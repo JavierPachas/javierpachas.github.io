@@ -5,7 +5,25 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
 
-  <title>Javier Pachas – AI / ML Engineer</title>
+  <title>Javier Pachas – AI Engineer</title>
+  <meta name="description" content="Javier Pachas, AI Engineer in Lima, Peru. LLM, RAG and eval systems in production. Co-founder of EdBot. Open to full-time remote roles." />
+  <link rel="canonical" href="https://javierpachas.github.io/" />
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Javier Pachas – AI Engineer" />
+  <meta property="og:description" content="AI Engineer building LLM, RAG and eval systems in production. Co-founder of EdBot. Open to full-time remote roles." />
+  <meta property="og:url" content="https://javierpachas.github.io/" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Javier Pachas",
+      "jobTitle": "AI Engineer",
+      "url": "https://javierpachas.github.io/",
+      "address": { "@type": "PostalAddress", "addressLocality": "Lima", "addressCountry": "PE" },
+      "knowsAbout": ["Large Language Models", "Retrieval-Augmented Generation", "LLM evaluation", "Machine Learning"],
+      "sameAs": ["https://www.linkedin.com/in/javierpachas", "https://github.com/JavierPachas"]
+    }
+  </script>
   <link rel="stylesheet" href="styles.css?v=2" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700&amp;display=swap" rel="stylesheet" />
@@ -28,12 +46,13 @@
       <button type="button" data-lang="pt" aria-pressed="false">PT</button>
     </div>
     <h1>Javier Pachas</h1>
-    <p class="tagline" data-i18n="hero.tagline">AI PM &nbsp;·&nbsp; Analytics Leader &nbsp;·&nbsp; MSc Physics</p>
+    <p class="tagline" data-i18n="hero.tagline">AI Engineer &nbsp;·&nbsp; LLM, RAG &amp; Evals in Production &nbsp;·&nbsp; MSc Physics</p>
     <nav class="main-nav">
       <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
       <a href="#education" data-i18n="nav.education">Education</a>
       <a href="#skills" data-i18n="nav.skills">Skills</a>
-      <a href="consulting.html" data-i18n="nav.consulting">Consulting</a>
       <a href="#contact" data-i18n="nav.contact">Contact</a>
     </nav>
   </header>
@@ -41,25 +60,50 @@
   <section id="about" class="section">
     <h2 data-i18n="about.title">About</h2>
     <div class="about-content">
-      <p data-i18n="about.p1">Lead Data Scientist and ML consultant with more than seven years of experience delivering data-driven solutions
-        for consumer goods, healthcare, government, telecom, streaming media, and atmospheric research.</p>
-      <p data-i18n="about.p2">Proficient in Python, SQL, data visualization, cloud computing, mathematical optimization, and applied AI.
-        Fluent in English, Portuguese, and Spanish (native).</p>
-      <p data-i18n="about.p3">Founder and AI PM of <a href="https://edbotlab.com" target="_blank" rel="noopener noreferrer" class="project-link">an AI-driven
-          EdTech platform</a> that personalizes admissions prep. Let’s connect if you’d like to collaborate, discuss AI
-        applications, or share innovation stories.</p>
-      <p class="previous-label" data-i18n="about.previous">Previous companies &amp; roles</p>
+      <p data-i18n="about.p1">AI Engineer building LLM systems in production. Co-founder of <a href="https://edbotlab.com" target="_blank" rel="noopener noreferrer" class="project-link">EdBot</a>, an AI
+        tutoring platform for university admissions prep used by 1,500+ students, where I lead all AI engineering:
+        LLM orchestration, RAG pipelines, and an LLM-as-judge eval harness that catches regressions before deploy.</p>
+      <p data-i18n="about.p2">Before that, more than seven years delivering machine-learning and analytics solutions for consumer
+        goods, healthcare, government, and telecom.</p>
+      <p data-i18n="about.p3">Open to full-time remote AI Engineer roles. Fluent in English, Portuguese, and Spanish (native).</p>
+    </div>
+  </section>
+
+  <section id="projects" class="section alt">
+    <h2 data-i18n="projects.title">Projects</h2>
+    <div class="education-list">
+      <article class="education-entry">
+        <p class="education-school"><a href="https://edbotlab.com" target="_blank" rel="noopener noreferrer" class="project-link">EdBot</a></p>
+        <p class="education-detail" data-i18n="proj.edbot.meta">In production · 1,500+ students · Google for Startups Cloud Program</p>
+        <p class="education-detail" data-i18n="proj.edbot.desc">AI tutoring platform for university admissions prep in Peru. LLM orchestration for
+          assessment, hints, and content generation; RAG on Supabase + pgvector with retrieval evals; LLM-as-judge
+          eval harness. Python, TypeScript, LangGraph.</p>
+      </article>
+
+      <article class="education-entry">
+        <p class="education-school"><a href="https://github.com/JavierPachas/perufindocs" target="_blank" rel="noopener noreferrer" class="project-link">PeruFinDocs</a></p>
+        <p class="education-detail" data-i18n="proj.pfd.meta">Open source · In development</p>
+        <p class="education-detail" data-i18n="proj.pfd.desc">Document intelligence agent for Peruvian financial regulation (SBS, BCRP, BVL), designed
+          around grounded citations and multi-model evals. TypeScript, Mastra.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="experience" class="section">
+    <h2 data-i18n="experience.title">Previous experience</h2>
+    <div class="about-content">
       <div class="previous-companies">
         <span>Procter &amp; Gamble <em data-i18n="role.pg">Analytics &amp; Insights Senior Manager</em></span>
-        <span>CGR <em data-i18n="role.cgr">ML and BI Consultant</em></span><span>CRP Radios <em data-i18n="role.crp">Lead of Data Science</em></span>
-        <span>Clínica Internacional <em data-i18n="role.clinica">Lead of Data Analytics</em></span>
-        <span>Telefónica <em data-i18n="role.telefonica">Pricing Specialist</em></span>
+        <span>CGR <em data-i18n="role.cgr">ML and BI Consultant · procurement risk scoring</em></span>
+        <span>CRP Radios <em data-i18n="role.crp">Lead of Data Science</em></span>
+        <span>Clínica Internacional <em data-i18n="role.clinica">Lead of Data Analytics · patient no-show prediction</em></span>
+        <span>Telefónica <em data-i18n="role.telefonica">Pricing Specialist · churn and propensity models</em></span>
         <span>Movix <em data-i18n="role.movix">Business Analyst</em></span>
       </div>
     </div>
   </section>
 
-  <section id="education" class="section">
+  <section id="education" class="section alt">
     <h2 data-i18n="education.title">Education</h2>
     <div class="education-list">
       <article class="education-entry">
@@ -79,20 +123,22 @@
     </div>
   </section>
 
-  <section id="skills" class="section alt">
+  <section id="skills" class="section">
     <h2 data-i18n="skills.title">Core Skills</h2>
     <div class="badge-grid">
       <span class="badge">Python</span>
+      <span class="badge">TypeScript</span>
       <span class="badge">SQL</span>
-      <span class="badge" data-i18n="skill.dsa">Data Structures &amp; Algorithms</span>
-      <span class="badge">Machine Learning</span>
-      <span class="badge">FastAPI</span>
       <span class="badge" data-i18n="skill.llm">Large Language Models</span>
-      <span class="badge">Databricks</span>
-      <span class="badge">Langchain & Hugging Face</span>
-      <span class="badge">MongoDB</span>
+      <span class="badge">RAG</span>
+      <span class="badge">LLM Evals</span>
+      <span class="badge">LangGraph</span>
+      <span class="badge">FastAPI</span>
+      <span class="badge">Next.js</span>
+      <span class="badge">Supabase &amp; pgvector</span>
+      <span class="badge">Machine Learning</span>
       <span class="badge">Docker</span>
-      <span class="badge">GCP & AWS</span>
+      <span class="badge">GCP &amp; AWS</span>
     </div>
   </section>
 
@@ -106,10 +152,11 @@
   </section>
 
   <footer>
-    <p data-i18n="footer.index">© 2025 Javier Pachas. Built with pure HTML/CSS, hosted on GitHub Pages.</p>
+    <p data-i18n="footer.index">© 2026 Javier Pachas. Built with pure HTML/CSS, hosted on GitHub Pages.</p>
+    <p><a href="consulting.html" data-i18n="nav.consulting">Consulting</a></p>
   </footer>
 
-  <script src="i18n.js?v=2"></script>
+  <script src="i18n.js?v=3"></script>
   <script src="script.js?v=2"></script>
 </body>
 
